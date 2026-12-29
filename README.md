@@ -25,4 +25,12 @@
 - 필요한 것: iPadOS 18 이상, 맥이나 윈도우 컴퓨터, 케이블, 애플 계정
 - 서명이 없는 파일이라 컴퓨터에서 내 애플 계정으로 서명해 넣어야 해요. 무료 계정이면 7일마다 다시 넣어요.
 
+## 안드로이드 (시험판)
+
+**[안드로이드 앱 다운로드](https://github.com/mjfingers2/factory-plus-app/releases/latest/download/FactoryPlus-android.apk)**
+
+- 필요한 것: 안드로이드 10 이상
+- 받은 파일을 눌러 설치해요. 막히면 **설정 → 이 출처 허용**을 눌러요.
+- 아직 진짜 휴대폰에서 확인하지 못한 시험판이에요.
+
 사진·모델·소리의 사용 허락은 앱 안의 `Textures/LICENSE.md`, `web/sounds/LICENSES.md`, `web/models` 에 있어요.
